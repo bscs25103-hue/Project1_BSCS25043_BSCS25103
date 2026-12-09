@@ -11,8 +11,8 @@ services:
       - ./certs:/etc/nginx/certs:ro
     networks:
       - lab-net
-  # keep your partner's api and db services below on lab-net
-api:
+
+  api:
     build:
       context: ../../
       dockerfile: Dockerfile
